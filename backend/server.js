@@ -20,7 +20,7 @@ app.post("/api/products", async (req, res) => {
     const newProduct = new Product(product);
 
     try{
-        await newProduct.save(); //saves the product to the database
+        await newProduct.save(); 
         res.status(201).json({ success : true, data: newProduct });
     } catch (error){
         console.error("Error creating product", error.message);
